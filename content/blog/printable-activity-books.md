@@ -142,6 +142,8 @@ Each pack's [coloring book](/blog/printable-coloring-books/) is now a bigger col
 
 **Where to find it:** tap the Printables button on the page of any pack you own, or open Printables in Settings, the grown-ups' section. A grown-up check comes first.
 
+<video controls playsinline preload="metadata" poster="/assets/blog/printable-activity-books-reel-poster.jpg" aria-label="Short video showing the Wild Atlas activity books: the covers, all 15 books, and an example puzzle page" style="width:100%;max-width:420px;height:auto;aspect-ratio:9/16;display:block;margin:0 auto 2rem;border-radius:12px;background:#fff8ec"><source src="/assets/blog/printable-activity-books-reel.mp4" type="video/mp4">Your browser does not support the video tag. <a href="/assets/blog/printable-activity-books-reel.mp4">Download the video (MP4)</a>.</video>
+
 ## What's actually in the book
 
 For every animal in the pack, kids can color a picture, read real fun facts, and solve a puzzle. There are bonus puzzles toward the back, and an answer key to check their work (or peek).
