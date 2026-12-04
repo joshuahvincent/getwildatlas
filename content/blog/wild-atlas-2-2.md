@@ -69,7 +69,7 @@ tags: [product, update]
   .screen-row img { width: 100%; height: auto; display: block; margin: 0; }
 </style>
 
-This update is led by a new game in the Game Den, Animal Alphabet. Alongside it are a handful of smaller changes that make Wild Atlas easier to use, and easier to understand once your kids have been in it for a while.
+Wild Atlas 2.2 adds a new letters game, Animal Alphabet, a look at the games your kids play in Kid insights, and new printable activity books.
 
 **What's new in this update:**
 
@@ -82,7 +82,7 @@ This update is led by a new game in the Game Den, Animal Alphabet. Alongside it 
 
 ## Animal Alphabet
 
-A great game for kids just starting to learn their letters. They meet a real animal for every letter of the alphabet, then play Easy, Medium or Hard rounds when they're ready, so learning the alphabet feels like play. It plays in English, whatever language the rest of the app is set to. [Read the full writeup](/blog/animal-alphabet/).
+A great game for kids just starting to learn how to read: they learn their alphabet, then have fun testing what they know with their favorite animals. It plays in English, whatever language the rest of the app is set to. [Read the full writeup](/blog/animal-alphabet/).
 
 ## Kid insights, now with games
 
@@ -103,6 +103,12 @@ We also published 15 printable activity books, one for each collection, replacin
 <figure class="page-shot">
   <img loading="lazy" src="/assets/blog/printable-activity-books/cover.jpg" alt="Three Wild Atlas activity book covers fanned out: Ocean Creatures, Safari Stars and Dino Roars." style="width:100%">
 </figure>
+
+<div style="display:flex;gap:0.75rem;flex-wrap:wrap;justify-content:center;margin:1.5rem 0">
+  <img loading="lazy" src="/assets/blog/printable-activity-books/cover-happy-hounds.jpg" alt="Happy Hounds activity book cover" style="width:30%;min-width:140px;border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,0.14)">
+  <img loading="lazy" src="/assets/blog/printable-activity-books/cover-cool-cats.jpg" alt="Cool Cats activity book cover" style="width:30%;min-width:140px;border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,0.14)">
+  <img loading="lazy" src="/assets/blog/printable-activity-books/cover-rainforest-explorers.jpg" alt="Rainforest Explorers activity book cover" style="width:30%;min-width:140px;border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,0.14)">
+</div>
 
 Read more: [Printable Activity Books](/blog/printable-activity-books/)
 
