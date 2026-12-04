@@ -232,14 +232,16 @@ tags: [product, games]
 
 <div class="tldr">
   <div class="tldr-label">TL;DR</div>
-  <p>Animal Alphabet is the newest game in the Wild Atlas Game Den. It pairs letter names and sounds together, one at a time, each matched with a real animal. Start with Learn, then try Easy; Medium and Hard open up as your child plays. No timers, no lives, no score. English only for now.</p>
+  <p>Animal Alphabet is the newest game in the Wild Atlas Game Den. Your child hears each letter's name and its sound, matched with animals they know and love. Learn first, then three quiz levels. No timers, no lives, no score. English only for now.</p>
 </div>
 
-There is a particular kind of pointing that happens before a child can read: a finger on a cereal box, on a street sign, on the first letter of their own name, asking what it says and whether it is the same letter as theirs. That pointing is the whole idea behind Animal Alphabet. We built a game around it instead of waiting for it to happen on its own.
+Before children read, they get to know letters: what each one is called, and what sound it makes. We built Animal Alphabet on a few findings from early-literacy research, to support a child's first steps toward reading:
 
-## What It Is
+- Knowing letters is a building block of learning to read (National Early Literacy Panel, 2008).
+- Teaching a letter's sound alongside its name works better than either alone (Piasta & Wagner, 2010).
+- Children tend to know the letters in their own name first (Treiman & Broderick, 1998).
 
-Animal Alphabet sits second in the Game Den, right where your child would reach for it after the game they already know.
+So in Animal Alphabet, every letter shows up big and little, together, with an animal your child will love. Tap the big letter to hear its name. Tap the little letter to hear its sound.
 
 <div class="screenshot-row">
   <figure>
@@ -252,32 +254,28 @@ Animal Alphabet sits second in the Game Den, right where your child would reach 
   </figure>
 </div>
 
-Like the other games in the Den, it opens on a simple choice: Learn, or one of three levels. Every letter and every animal is open from the start, with nothing to buy. Learn and Easy are always open; Medium and Hard open together once your child has finished a round at any level.
-
 ## Learn
 
-In Learn, your child moves through the alphabet one letter at a time. The big letter and the little letter sit side by side. Tap the big letter and you hear its name; tap the little letter and you hear the sound it makes. Under the letter is a real animal to go with it, and a tray of other animal friends whose names start with that same sound (X is the one letter where the name ends with it instead).
+Learn walks through the alphabet one letter at a time: the big and little letter, a real animal, and a tray of friends whose names start with the same sound. Press Play and it moves along on its own; any tap pauses it. If a letter is in your child's own name, it gets a star.
 
 <div class="screenshot-row">
   <figure>
-    <img src="/assets/blog/animal-alphabet/learn-young.jpg" alt="The Learn screen for a Young Explorer: the big and little letter, a lead animal, a full tray of friend animals, and a strip of letters along the bottom.">
-    <figcaption>Learn, for a Young Explorer (5 and up).</figcaption>
+    <img src="/assets/blog/animal-alphabet/learn-young.jpg" alt="The Learn screen for the letter D, with the lead animal, a tray of friend animals and a strip of letters.">
+    <figcaption>Learn, for ages 5 and up.</figcaption>
   </figure>
   <figure>
-    <img src="/assets/blog/animal-alphabet/learn-tiny.jpg" alt="The Learn screen for a Tiny Explorer: a single letter tile, a lead animal, two friend animals, and a guide hand pointing to what to tap next.">
-    <figcaption>Learn, for a Tiny Explorer (under 5).</figcaption>
+    <img src="/assets/blog/animal-alphabet/learn-tiny.jpg" alt="The simpler Learn screen for a Tiny Explorer: one letter, a lead animal, two friends and a guide hand.">
+    <figcaption>A simpler screen for under 5.</figcaption>
   </figure>
   <figure>
     <img src="/assets/blog/animal-alphabet/learn-name-star.jpg" alt="The Learn screen showing a letter that appears in the child's own name, marked with a star.">
-    <figcaption>A letter from your child's own name gets a star.</figcaption>
+    <figcaption>A letter from your child's name gets a star.</figcaption>
   </figure>
 </div>
 
-Press Play and the app walks the whole alphabet on its own, one letter after another, and any tap pauses it so your child can linger. If a letter happens to be in your child's own name, it gets a small star on screen. Children tend to know the letters in their own name before any others, so we built the game to notice when one shows up.
-
 ## Easy, Medium, Hard
 
-From Learn, the three quiz levels follow. Easy asks your child to pick the animal, or the letter, with two choices on screen. Medium raises that to three choices and adds matching the little letter to the big one. Hard goes to four choices, in lowercase, and adds matching the big letter to the little one.
+Easy asks your child to pick the animal for a letter, or the letter for an animal, from two choices. Medium adds a third choice and matching little letters to big ones. Hard has four choices, in lowercase. Learn and Easy are always open; Medium and Hard open together once your child has finished a round.
 
 <div class="screenshot-row">
   <figure>
@@ -285,46 +283,32 @@ From Learn, the three quiz levels follow. Easy asks your child to pick the anima
     <figcaption>Easy: two choices.</figcaption>
   </figure>
   <figure>
-    <img src="/assets/blog/animal-alphabet/quiz-medium.jpg" alt="Medium level: three answer choices, including a question matching the little letter to the big letter.">
+    <img src="/assets/blog/animal-alphabet/quiz-medium.jpg" alt="Medium level: three answer choices, matching a little letter to the big letter.">
     <figcaption>Medium: three choices.</figcaption>
   </figure>
   <figure>
-    <img src="/assets/blog/animal-alphabet/finish.jpg" alt="The results screen at the end of a round, with an option to change level or play again.">
-    <figcaption>Every round ends here, whatever the score.</figcaption>
+    <img src="/assets/blog/animal-alphabet/finish.jpg" alt="The results screen at the end of a round, with a choice of level and Play Again.">
+    <figcaption>Every round ends here.</figcaption>
   </figure>
 </div>
 
-There is no timer and no score. A wrong answer gets a gentle "Not quite, try again," and after a few tries the right answer lights up on its own. A right answer gets a cheer. Every child finishes every round, which is the point: Animal Alphabet is not built to sort children into fast and slow.
+There is no timer and no score. A wrong answer gets a gentle "Not quite. Try again!", and after a few tries the right answer lights up. Every child finishes every round.
 
-## Why We Built It This Way
+## How we built it
 
-A few choices sit underneath the game, and we think they are worth saying out loud.
+**Matched by sound, not spelling.** Animals are paired by the sound their name starts with, so a cheetah doesn't go with C and a giraffe doesn't go with G. Most are living animals, and a few are from long ago, like the dinosaurs Utahraptor and Velociraptor. X is the one exception: no animal name begins with the X sound, so we use a name that ends in it, the red fox.
 
-**Letter name and sound, together.** A letter has a name and a sound, and both come up in the game. We put the name on the big letter and the sound on the little one, so a child meets both together rather than one at a time.
+**Calm on purpose.** A miss is "try again," not a loss, so the game isn't built to sort children into fast and slow.
 
-**A real animal, matched by sound, not spelling.** Animals are paired by the sound a name starts with, not how it's spelled, which meant leaving a few favorites out of their usual letter (a cheetah doesn't belong with C, a giraffe doesn't belong with G, once you're going by sound). Most are living animals, and a few are from long ago, like the dinosaurs Utahraptor and Velociraptor. X is the one honest exception: no animal name begins with the X sound, so we use a name that ends in it, the red fox.
+**Made for a grown-up to join.** Many children's apps work better with a grown-up alongside, so Play and the read-aloud voice are made to be used together on a lap, not handed off. That is a design choice, not a research finding.
 
-**Your child's own name comes first.** Children tend to learn the letters in their own name before any others, which is part of why we built the star.
+## Who it's for
 
-**Calm on purpose.** No timers, no lives, no score. A miss is "try again," not a loss.
+Wild Atlas has two age bands: Tiny Explorer (under 5) and Young Explorer (5 and up). The Tiny Learn screen is simpler, with one letter, one lead animal and two friends. Young Explorers get the full tray and a strip of letters. Which fits your child is your call, and we did not design the game to measure, diagnose or predict anything about an individual child. It plays in English whatever language the rest of the app is set to.
 
-**Built to be used with a grown-up.** Many children's apps work better with a grown-up alongside, so Play and the read-aloud voice are made to be used together on a lap, not handed off.
-
-To be plain about the one claim we're willing to make here: knowing letters is a building block of learning to read. Nothing more specific than that.
-
-## Who It's For
-
-Wild Atlas groups children into two bands: Tiny Explorer, under 5, and Young Explorer, 5 and up. Animal Alphabet's Learn screen follows that same split. A Tiny Explorer gets a simpler screen: one letter, one lead animal, two friends, and a guide hand pointing to what comes next. A Young Explorer gets the full screen: the whole tray of friends and the complete strip of letters across the bottom, with Easy showing two choices either way.
-
-Which band fits your child on a given day is your call, not ours. We made two Learn screens so the younger one has fewer things on it at once; we did not design Animal Alphabet to measure, diagnose or predict anything about an individual child. It plays in English whatever language the rest of the app is set to.
-
-## A Note on the Research
-
-Letter knowledge in early childhood is one of the more studied corners of literacy research, and it's where our one claim comes from: a 2008 report from the National Early Literacy Panel found that knowing letters is one of the early skills linked to how a child goes on to read. A meta-analysis by Piasta and Wagner (2010) found that teaching a letter's sound alongside its name works better than either alone, which is the whole shape of our Learn screen. Treiman and Broderick's 1998 study on what children know about the letters in their own name is why ours get a star. Play and the narration are also built for a grown-up and a child together rather than a child alone, which is a design choice, not a research finding.
+None of this is a promise that Animal Alphabet will get any one child reading sooner, or at all. Letter learning happens at very different paces, and no app controls for everything that shapes it. What the design does is put a letter's name and sound together, leave room for a grown-up to sit in, and give a child a reason to look closely at the alphabet that has nothing to do with a worksheet.
 
 <p class="citation">National Early Literacy Panel. (2008). <em>Developing Early Literacy: Report of the National Early Literacy Panel.</em> National Institute for Literacy.<br>Piasta, S. B., & Wagner, R. K. (2010). Developing early literacy skills: A meta-analysis of alphabet learning and instruction. <em>Reading Research Quarterly, 45</em>(1), 8–38.<br>Treiman, R., & Broderick, V. (1998). What's in a name: Children's knowledge about the letters in their own names. <em>Journal of Experimental Child Psychology, 70</em>(2), 97–116.</p>
-
-None of this is a promise that Animal Alphabet will get any one child reading sooner, or at all. Letter learning happens at very different paces for different kids, and no app controls for the many things that shape that. What the design does do is put letter name and sound together instead of apart, make room for a grown-up to sit in, and give a reason to look closely at the alphabet that has nothing to do with a worksheet.
 
 ---
 
