@@ -304,9 +304,7 @@ There is no timer and no score. A wrong answer gets a gentle "Not quite. Try aga
 
 ## Who it's for
 
-Wild Atlas has two age bands: Tiny Explorer (under 5) and Young Explorer (5 and up). The Tiny Learn screen is simpler, with one letter, one lead animal and two friends. Young Explorers get the full tray and a strip of letters. Which fits your child is your call, and we did not design the game to measure, diagnose or predict anything about an individual child. It plays in English whatever language the rest of the app is set to.
-
-None of this is a promise that Animal Alphabet will get any one child reading sooner, or at all. Letter learning happens at very different paces, and no app controls for everything that shapes it. What the design does is put a letter's name and sound together, leave room for a grown-up to sit in, and give a child a reason to look closely at the alphabet that has nothing to do with a worksheet.
+Tiny Explorers (under 5) get a simpler Learn screen, with one letter, one lead animal and two friends. Young Explorers (5 and up) get the full tray and a strip of letters. It plays in English whatever language the app is set to, and it isn't a promise that any one child will read sooner.
 
 <p class="citation">National Early Literacy Panel. (2008). <em>Developing Early Literacy: Report of the National Early Literacy Panel.</em> National Institute for Literacy.<br>Piasta, S. B., & Wagner, R. K. (2010). Developing early literacy skills: A meta-analysis of alphabet learning and instruction. <em>Reading Research Quarterly, 45</em>(1), 8–38.<br>Treiman, R., & Broderick, V. (1998). What's in a name: Children's knowledge about the letters in their own names. <em>Journal of Experimental Child Psychology, 70</em>(2), 97–116.</p>
 
