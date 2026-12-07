@@ -1,0 +1,250 @@
+---
+layout: layouts/blog-base.njk
+title: "Wild Atlas Newsletter #4: Warm Wishes and Reindeer Eyes"
+permalink: /newsletter/issue-04/
+date: 2026-12-06
+excerpt: "Wild Atlas 2.2, a new letters game, and activity books for the holiday break."
+tags: newsletter
+issueNumber: 4
+issueDate: "December 2026"
+---
+
+{#- Web copy of Newsletter #4. Do not merge before 2.2 is live and the 2.2 and Animal Alphabet posts are published. -#}
+
+<style>
+  .wa-issue {
+    --forest:    #1B2B1D;
+    --lichen:    #6B8C52;
+    --ember:     #C25A28;
+    --parchment: #F3EAD8;
+    --issue-ink: #2A2118;
+    --issue-muted: #6B5E4F;
+    --issue-rule: #E4D8BE;
+  }
+
+  .wa-issue { margin: 0 0 3rem; }
+
+  /* ── Masthead ── */
+  .wa-masthead {
+    background: var(--forest);
+    border-radius: 14px;
+    padding: 2rem 1.5rem 1.75rem;
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+  .wa-masthead-eyebrow {
+    font-family: "Nunito", system-ui, sans-serif;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--lichen);
+    margin: 0 0 0.5rem;
+  }
+  .wa-masthead-logo {
+    font-family: "Fredoka", system-ui, sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #F0EBE0;
+    line-height: 1;
+    margin: 0;
+  }
+  .wa-masthead-logo span { color: var(--lichen); }
+  .wa-masthead-meta {
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #A8B89A;
+    margin: 1rem 0 0;
+  }
+
+  /* ── Section labels ── */
+  .wa-label {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    font-family: "Nunito", system-ui, sans-serif;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--lichen);
+    margin: 2.5rem 0 0.75rem;
+  }
+  .wa-label::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--issue-rule);
+  }
+
+  /* ── Founder note ── */
+  .wa-note {
+    border-left: 3px solid var(--lichen);
+    padding: 0.25rem 0 0.25rem 1.25rem;
+    margin: 0 0 1rem;
+  }
+  .wa-note p { margin: 0 0 1rem; }
+  .wa-note p:last-child { margin-bottom: 0; }
+  .wa-note-sig { color: var(--issue-muted); font-size: 0.95rem; }
+
+  /* ── Cards ── */
+  .wa-card {
+    background: var(--parchment);
+    border-radius: 12px;
+    padding: 1.5rem 1.5rem 1.25rem;
+    margin: 0 0 1.5rem;
+  }
+  .wa-card h3 { margin-top: 0; }
+  .wa-card > p:last-child { margin-bottom: 0; }
+
+  .wa-list { margin: 0; padding-left: 1.1rem; }
+  .wa-list li { margin-bottom: 0.75rem; }
+  .wa-list li:last-child { margin-bottom: 0; }
+
+  /* ── Gift / code block ── */
+  .wa-gift {
+    background: var(--forest);
+    border-radius: 12px;
+    padding: 1.75rem 1.5rem;
+    margin: 0 0 1.5rem;
+    color: #DCE4D4;
+  }
+  .wa-gift h3 {
+    color: #F0EBE0;
+    margin: 0 0 0.5rem;
+  }
+  .wa-gift p { margin: 0 0 1rem; font-size: 0.98rem; }
+  .wa-gift-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--lichen);
+    margin: 0 0 0.5rem;
+  }
+  .wa-code {
+    display: inline-block;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 1.15rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    color: #F0EBE0;
+    background: rgba(240, 235, 224, 0.1);
+    border: 1px dashed var(--lichen);
+    border-radius: 8px;
+    padding: 0.6rem 1.1rem;
+    margin: 0 0 1rem;
+  }
+
+  /* ── Buttons ── */
+  .wa-btn {
+    display: inline-block;
+    background: var(--ember);
+    color: #fff;
+    font-family: "Fredoka", system-ui, sans-serif;
+    font-weight: 700;
+    font-size: 0.95rem;
+    text-decoration: none;
+    padding: 0.7rem 1.4rem;
+    border-radius: 8px;
+  }
+  .wa-btn:hover { opacity: 0.88; text-decoration: none; }
+  .wa-btn:focus-visible { outline: 2px solid var(--forest); outline-offset: 3px; }
+
+  .wa-divider {
+    border: none;
+    border-top: 1px solid var(--issue-rule);
+    margin: 2.5rem 0;
+  }
+
+  .wa-back {
+    display: inline-block;
+    margin-top: 1rem;
+    font-size: 0.95rem;
+  }
+
+  @media (max-width: 480px) {
+    .wa-masthead-logo { font-size: 1.6rem; }
+    .wa-gift, .wa-card { padding: 1.25rem 1.1rem; }
+  }
+
+  /* ── Issue 3 additions: cover banner, image strips, featured animal ── */
+  .wa-banner { margin: 0 0 2rem; }
+  .wa-banner img { display: block; width: 100%; height: auto; border-radius: 14px; }
+  .wa-strip { margin: 1.25rem 0 1rem; }
+  .wa-strip img { display: block; width: 100%; height: auto; }
+  .wa-feature img { display: block; width: 100%; max-width: 360px; height: auto; border-radius: 10px; margin: 0.75rem 0 1rem; }
+  .wa-social { color: var(--issue-muted); font-size: 0.95rem; }
+</style>
+
+<article class="wa-issue">
+
+  <p class="wa-banner"><img src="/assets/newsletter/issue-04/newsletter-banner-issue-04.jpg" width="1376" height="768" alt="A reindeer standing in snow under the northern lights, with a sleeping fox, a lantern, a snowy owl and pine trees strung with warm lights"></p>
+
+  <header class="wa-masthead">
+    <p class="wa-masthead-eyebrow">From the team at</p>
+    <p class="wa-masthead-logo">Wild <span>Atlas</span></p>
+    <p class="wa-masthead-meta">Issue No. 4 &middot; December 2026</p>
+  </header>
+
+  <h1>Warm Wishes and Reindeer Eyes</h1>
+
+  <div class="wa-note">
+    <p>Hey everyone,</p>
+    <p>Happy holidays! I hope your season has some warm drinks, cozy evenings and at least one kid who wants to tell you all about an animal.</p>
+    <p>Here is a good one to start with. Reindeer have a hidden mirror inside their eyes. It is gold in summer and turns deep blue in winter, which helps them see through the long, dark Arctic night.</p>
+    <p>This month: Wild Atlas 2.2, a new letters game, and activity books you can print for the break.</p>
+    <p class="wa-note-sig">Warmly,<br>Josh</p>
+  </div>
+
+  <hr class="wa-divider">
+
+  <h2>New in Wild Atlas 2.2</h2>
+  <ul class="wa-list">
+    <li><strong>Animal Alphabet</strong>, a new letters game in the Game Den</li>
+    <li><strong>Kid insights</strong> now shows the games your child has played, with time and rounds</li>
+    <li><strong>Home buttons</strong> now have names under them: Videos, Badges, Games, Grown-ups</li>
+  </ul>
+  <h3>Fixes and smaller changes</h3>
+  <ul class="wa-list">
+    <li>In every game, a harder level opens once an easier round is finished, and Play Again keeps the same level</li>
+    <li>If a download stalls during first-time setup, the app now picks itself back up</li>
+    <li>Removing an explorer now clears that child's activity from the device</li>
+  </ul>
+  <p style="margin-top:1.25rem;"><a class="wa-btn" href="https://apps.apple.com/us/app/wild-atlas/id6761081031">Update Wild Atlas</a></p>
+  <p><a href="/blog/wild-atlas-2-2/">Read about 2.2 &rarr;</a></p>
+
+  <hr class="wa-divider">
+
+  <p class="wa-label">From the blog</p>
+  <h2>Animal Alphabet</h2>
+  <p>Every letter from A to Z, big and little, with an animal for each one. Learn the letters, then play quiz rounds at three levels. It plays in English, whatever language the rest of the app is set to.</p>
+  <p><a class="wa-btn" href="/blog/animal-alphabet/">Meet Animal Alphabet</a></p>
+
+  <h2>A Full Activity Book for Every Pack</h2>
+  <p>The coloring book in every pack is now a full activity book, with mazes, word searches, sums and more. All 15 are in Printables, free to download for any pack you own.</p>
+  <p class="wa-strip"><img src="/assets/blog/printable-activity-books/cover.jpg" alt="Three Wild Atlas activity book covers: Ocean Creatures, Safari Stars and Dino Roars" loading="lazy"></p>
+  <p><a class="wa-btn" href="/blog/printable-activity-books/">See the activity books</a></p>
+
+  <hr class="wa-divider">
+
+  <p class="wa-label">Featured animal of the newsletter</p>
+  <div class="wa-card wa-feature">
+    <h3>The reindeer</h3>
+    <img src="/assets/blog/reindeer-facts-for-kids/baby.jpg" alt="A young reindeer calf on the spring tundra" loading="lazy">
+    <ul class="wa-list">
+      <li>Boy and girl reindeer both grow antlers.</li>
+      <li>Reindeer feet go click, click, click as they walk. Scientists think the sound may help a herd stay together in fog or snow.</li>
+      <li>A grown-up reindeer weighs a little less than nine 5-year-olds put together!</li>
+    </ul>
+    <p style="margin-top:1rem;">Can you click your tongue like a reindeer's feet?</p>
+    <p>In the app, look for the caribou (the same animal) in the Planet Pioneers pack.</p>
+  </div>
+
+  <p>Raise explorers, not scrollers.<br>Wild Atlas</p>
+  <p class="wa-social">Follow along: <a href="https://x.com/WildAtlasApp">X</a> | <a href="https://www.instagram.com/wildatlas.app">Instagram</a> | <a href="https://www.facebook.com/profile.php?id=61595239020717">Facebook</a> | <a href="https://www.linkedin.com/company/wild-atlas">LinkedIn</a></p>
+
+  <p><a class="wa-back" href="/newsletter/">&larr; All issues</a></p>
+
+</article>
