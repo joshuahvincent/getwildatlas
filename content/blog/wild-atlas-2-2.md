@@ -1,8 +1,7 @@
 ---
 layout: layouts/post.njk
 title: "New in Wild Atlas: Animal Alphabet, and a Few Things We Fixed"
-status: draft
-date: 2026-12-04
+date: 2026-12-06
 author: Wild Atlas
 excerpt: "This update brings Animal Alphabet to the Game Den, a clearer look at the games your kids play, and a handful of quiet fixes that make the app feel steadier."
 permalink: /blog/wild-atlas-2-2/

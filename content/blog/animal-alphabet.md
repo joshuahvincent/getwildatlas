@@ -1,8 +1,7 @@
 ---
 layout: layouts/post.njk
 title: "Animal Alphabet: A New Letters Game in Wild Atlas"
-status: draft
-date: 2026-12-04
+date: 2026-12-06
 author: Wild Atlas
 excerpt: "Animal Alphabet is a new Game Den game: every letter from A to Z, big and little, with an animal for each. Learn the letters, then play quiz rounds."
 permalink: /blog/animal-alphabet/
